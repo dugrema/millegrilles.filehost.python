@@ -39,6 +39,8 @@ services:
     secrets:
       - source: filehost
         target: key_cert.pem
+      - source: filehost_xkey
+        target: xkey.pem
       - source: passwd_redis
         target: passwd.redis.txt
     hostname: filehost
@@ -57,5 +59,7 @@ configs:
 secrets:
   filehost:
     file: ${MILLEGRILLES_ROOT}/secrets/filehost.pem
+  filehost_xkey:
+    file: ${MILLEGRILLES_ROOT}/secrets/filehost.xkey.pem
   passwd_redis:
     file: ${MILLEGRILLES_ROOT}/secrets/redis.txt
