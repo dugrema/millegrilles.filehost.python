@@ -1,2 +1,2 @@
 --extra-index-url https://libs.millegrilles.com/python/dist
-millegrilles_messages>=2026.9.56
+millegrilles_messages>=2026.9.57
